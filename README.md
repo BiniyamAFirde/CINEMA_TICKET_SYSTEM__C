@@ -6,7 +6,7 @@ Course: Graphical User Interfaces (EGUI)
 Academic Year: 2024-2025
 Institution: Warsaw University of Technology
 Faculty: Faculty of Electronics and Information Technology
-Student: Biniyam Firde
+Student: B F
 Repository: GitLab Project
 
 
@@ -591,7 +591,7 @@ Docker Documentation
 
 
 👨‍💻 Author
-Biniyam Firde
+B F
 Warsaw University of Technology
 Faculty of Electronics and Information Technology
 Academic Year: 2024-2025
